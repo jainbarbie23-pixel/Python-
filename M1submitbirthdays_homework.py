@@ -1,17 +1,17 @@
 print("BIRTHDAY LIST")
-Sarah= ("June 19")
-Isabelle=("September 26 ")
-Lucy= ("February 9 ")
-Farah= ("April 10 ")
-Lilah=("May 6")
-name=("Friends name:Stacey")
-birthday=("their birthday:July 6 ")
-friend=("New friend: Stacey- July 6 ")
-print(Sarah)
-print(Lilah)
-print(Isabelle)
-print(Lucy)
-print(Farah)
-print(name)
-print(birthday)
-print(friend)
+Sarah="June 19"
+print("Sarah:",Sarah)
+Lilah="January 29"
+print("Lilah:",Lilah)
+Mary="April 8"
+print("Mary:",Mary)
+Isabelle="May 13"
+print("Isabelle:",Isabelle)
+Maiya="December 19"
+print("Maiya:",Maiya)
+
+name=input("Enter a name!")
+birthday=input("Enter a birthday!")
+print("New friend:",name)
+print(name,birthday)
+
