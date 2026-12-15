@@ -2,7 +2,7 @@
 print("===== CONGRATULATIONS MESSAGE =====")
 big_word = input()
 big_word.upper()
-lower_case = input("Type the word in lower case:").lower
+lower_case = input("Type the word in lower case:").lower()
 print("You typed",lower_case )
 
 # TODO 3: Print the two lines.
